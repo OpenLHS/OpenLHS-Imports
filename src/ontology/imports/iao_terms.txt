@@ -7,6 +7,7 @@ IAO:0000104	# Plan spec
 IAO:0000007	# Action spec
 IAO:0000005	# Objective spec
 IAO:0020000	# identifier
+IAO:0000064 # algorithm
 IAO:0000578	# CRID
 IAO:0000577	# CRID symbol
 IAO:0000579	# CRID registry
