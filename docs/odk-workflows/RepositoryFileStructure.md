@@ -17,6 +17,7 @@ These are the current imports in OPENLHS-IMPORTS
 | Import | URL | Type |
 | ------ | --- | ---- |
 | bfo | http://purl.obolibrary.org/obo/bfo.owl | mirror |
+| cob | http://purl.obolibrary.org/obo/cob.owl | custom |
 | ro | http://purl.obolibrary.org/obo/ro.owl | custom |
 | obi | http://purl.obolibrary.org/obo/obi.owl | custom |
 | iao | http://purl.obolibrary.org/obo/iao.owl | custom |

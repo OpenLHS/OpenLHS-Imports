@@ -7,59 +7,65 @@ Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 
 
 Ontology(<http://purl.obolibrary.org/obo/OpenLHS-Imports/imports/cco_import.owl>
-<http://purl.obolibrary.org/obo/OpenLHS-Imports/releases/2023-06-27/imports/cco_import.owl>
-Annotation(owl:versionInfo "2023-06-27")
+<http://purl.obolibrary.org/obo/OpenLHS-Imports/releases/2026-12-17/imports/cco_import.owl>
+Annotation(owl:versionInfo "2026-12-17")
 
-Declaration(Class(<http://purl.obolibrary.org/obo/BFO_0000015>))
 Declaration(Class(<http://purl.obolibrary.org/obo/BFO_0000017>))
 Declaration(Class(<http://purl.obolibrary.org/obo/BFO_0000040>))
-Declaration(Class(<http://www.ontologyrepository.com/CommonCoreOntologies/Agent>))
-Declaration(Class(<http://www.ontologyrepository.com/CommonCoreOntologies/AgentCapability>))
+Declaration(Class(<https://www.commoncoreontologies.org/ont00001017>))
+Declaration(Class(<https://www.commoncoreontologies.org/ont00001379>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/BFO_0000056>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/BFO_0000057>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/BFO_0000196>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0000052>))
-Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0000053>))
-Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0000056>))
-Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0000057>))
-Declaration(ObjectProperty(<http://www.ontologyrepository.com/CommonCoreOntologies/agent_in>))
 Declaration(ObjectProperty(<http://www.ontologyrepository.com/CommonCoreOntologies/capability_of>))
-Declaration(ObjectProperty(<http://www.ontologyrepository.com/CommonCoreOntologies/has_agent>))
-Declaration(ObjectProperty(<http://www.ontologyrepository.com/CommonCoreOntologies/has_capability>))
-Declaration(AnnotationProperty(<http://purl.obolibrary.org/obo/IAO_0000115>))
-Declaration(AnnotationProperty(<http://www.ontologyrepository.com/CommonCoreOntologies/is_curated_in_ontology>))
+Declaration(ObjectProperty(<https://www.commoncoreontologies.org/ont00001787>))
+Declaration(ObjectProperty(<https://www.commoncoreontologies.org/ont00001833>))
+Declaration(ObjectProperty(<https://www.commoncoreontologies.org/ont00001889>))
+Declaration(ObjectProperty(<https://www.commoncoreontologies.org/ont00001954>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#definition>))
+Declaration(AnnotationProperty(<https://www.commoncoreontologies.org/ont00001754>))
+Declaration(AnnotationProperty(<https://www.commoncoreontologies.org/ont00001760>))
 
 ############################
 #   Object Properties
 ############################
 
-# Object Property: <http://www.ontologyrepository.com/CommonCoreOntologies/agent_in> (agent in)
-
-AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.ontologyrepository.com/CommonCoreOntologies/agent_in> "x agent_in y iff y is an instance of Process and x is an instance of Agent, such that x is causally active in y."@en)
-AnnotationAssertion(<http://www.ontologyrepository.com/CommonCoreOntologies/is_curated_in_ontology> <http://www.ontologyrepository.com/CommonCoreOntologies/agent_in> "http://www.ontologyrepository.com/CommonCoreOntologies/Mid/AgentOntology"^^xsd:anyURI)
-AnnotationAssertion(rdfs:label <http://www.ontologyrepository.com/CommonCoreOntologies/agent_in> "agent in"@en)
-SubObjectPropertyOf(<http://www.ontologyrepository.com/CommonCoreOntologies/agent_in> <http://purl.obolibrary.org/obo/RO_0000056>)
-InverseObjectProperties(<http://www.ontologyrepository.com/CommonCoreOntologies/agent_in> <http://www.ontologyrepository.com/CommonCoreOntologies/has_agent>)
-
 # Object Property: <http://www.ontologyrepository.com/CommonCoreOntologies/capability_of> (<http://www.ontologyrepository.com/CommonCoreOntologies/capability_of>)
 
 SubObjectPropertyOf(<http://www.ontologyrepository.com/CommonCoreOntologies/capability_of> <http://purl.obolibrary.org/obo/RO_0000052>)
-InverseObjectProperties(<http://www.ontologyrepository.com/CommonCoreOntologies/capability_of> <http://www.ontologyrepository.com/CommonCoreOntologies/has_capability>)
-ObjectPropertyDomain(<http://www.ontologyrepository.com/CommonCoreOntologies/capability_of> <http://www.ontologyrepository.com/CommonCoreOntologies/AgentCapability>)
-ObjectPropertyRange(<http://www.ontologyrepository.com/CommonCoreOntologies/capability_of> <http://www.ontologyrepository.com/CommonCoreOntologies/Agent>)
 
-# Object Property: <http://www.ontologyrepository.com/CommonCoreOntologies/has_agent> (has agent)
+# Object Property: <https://www.commoncoreontologies.org/ont00001787> (agent in)
 
-AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.ontologyrepository.com/CommonCoreOntologies/has_agent> "x has_agent y iff x is an instance of Process and y is an instance of Agent, such that y is causally active in x."@en)
-AnnotationAssertion(<http://www.ontologyrepository.com/CommonCoreOntologies/is_curated_in_ontology> <http://www.ontologyrepository.com/CommonCoreOntologies/has_agent> "http://www.ontologyrepository.com/CommonCoreOntologies/Mid/AgentOntology"^^xsd:anyURI)
-AnnotationAssertion(rdfs:label <http://www.ontologyrepository.com/CommonCoreOntologies/has_agent> "has agent"@en)
-SubObjectPropertyOf(<http://www.ontologyrepository.com/CommonCoreOntologies/has_agent> <http://purl.obolibrary.org/obo/RO_0000057>)
+AnnotationAssertion(rdfs:label <https://www.commoncoreontologies.org/ont00001787> "agent in"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://www.commoncoreontologies.org/ont00001787> "x agent_in y iff y is an instance of Process and x is an instance of Agent, such that x is causally active in y."@en)
+AnnotationAssertion(<https://www.commoncoreontologies.org/ont00001760> <https://www.commoncoreontologies.org/ont00001787> <https://www.commoncoreontologies.org/AgentOntology>)
+SubObjectPropertyOf(<https://www.commoncoreontologies.org/ont00001787> <http://purl.obolibrary.org/obo/BFO_0000056>)
+InverseObjectProperties(<https://www.commoncoreontologies.org/ont00001787> <https://www.commoncoreontologies.org/ont00001833>)
+ObjectPropertyDomain(<https://www.commoncoreontologies.org/ont00001787> <https://www.commoncoreontologies.org/ont00001017>)
 
-# Object Property: <http://www.ontologyrepository.com/CommonCoreOntologies/has_capability> (has capability)
+# Object Property: <https://www.commoncoreontologies.org/ont00001833> (has agent)
 
-AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.ontologyrepository.com/CommonCoreOntologies/has_capability> "x has_capability y iff x is an instance of Agent and y is an instance of Agent Capability, such that x bearer of y."@en)
-AnnotationAssertion(<http://www.ontologyrepository.com/CommonCoreOntologies/is_curated_in_ontology> <http://www.ontologyrepository.com/CommonCoreOntologies/has_capability> "http://www.ontologyrepository.com/CommonCoreOntologies/Mid/AgentOntology"^^xsd:anyURI)
-AnnotationAssertion(rdfs:label <http://www.ontologyrepository.com/CommonCoreOntologies/has_capability> "has capability"@en)
-SubObjectPropertyOf(<http://www.ontologyrepository.com/CommonCoreOntologies/has_capability> <http://purl.obolibrary.org/obo/RO_0000053>)
-ObjectPropertyDomain(<http://www.ontologyrepository.com/CommonCoreOntologies/has_capability> <http://www.ontologyrepository.com/CommonCoreOntologies/Agent>)
-ObjectPropertyRange(<http://www.ontologyrepository.com/CommonCoreOntologies/has_capability> <http://www.ontologyrepository.com/CommonCoreOntologies/AgentCapability>)
+AnnotationAssertion(rdfs:label <https://www.commoncoreontologies.org/ont00001833> "has agent"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://www.commoncoreontologies.org/ont00001833> "x has agent y =Def y agent in x."@en)
+AnnotationAssertion(<https://www.commoncoreontologies.org/ont00001760> <https://www.commoncoreontologies.org/ont00001833> <https://www.commoncoreontologies.org/AgentOntology>)
+SubObjectPropertyOf(<https://www.commoncoreontologies.org/ont00001833> <http://purl.obolibrary.org/obo/BFO_0000057>)
+ObjectPropertyRange(<https://www.commoncoreontologies.org/ont00001833> <https://www.commoncoreontologies.org/ont00001017>)
+
+# Object Property: <https://www.commoncoreontologies.org/ont00001889> (<https://www.commoncoreontologies.org/ont00001889>)
+
+InverseObjectProperties(<https://www.commoncoreontologies.org/ont00001889> <https://www.commoncoreontologies.org/ont00001954>)
+ObjectPropertyDomain(<https://www.commoncoreontologies.org/ont00001889> <https://www.commoncoreontologies.org/ont00001379>)
+ObjectPropertyRange(<https://www.commoncoreontologies.org/ont00001889> <https://www.commoncoreontologies.org/ont00001017>)
+
+# Object Property: <https://www.commoncoreontologies.org/ont00001954> (has capability)
+
+AnnotationAssertion(rdfs:label <https://www.commoncoreontologies.org/ont00001954> "has capability"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://www.commoncoreontologies.org/ont00001954> "x has capability y =Def y capability of x."@en)
+AnnotationAssertion(<https://www.commoncoreontologies.org/ont00001760> <https://www.commoncoreontologies.org/ont00001954> <https://www.commoncoreontologies.org/AgentOntology>)
+SubObjectPropertyOf(<https://www.commoncoreontologies.org/ont00001954> <http://purl.obolibrary.org/obo/BFO_0000196>)
+ObjectPropertyDomain(<https://www.commoncoreontologies.org/ont00001954> <https://www.commoncoreontologies.org/ont00001017>)
+ObjectPropertyRange(<https://www.commoncoreontologies.org/ont00001954> <https://www.commoncoreontologies.org/ont00001379>)
 
 
 
@@ -67,20 +73,22 @@ ObjectPropertyRange(<http://www.ontologyrepository.com/CommonCoreOntologies/has_
 #   Classes
 ############################
 
-# Class: <http://www.ontologyrepository.com/CommonCoreOntologies/Agent> (Agent)
+# Class: <https://www.commoncoreontologies.org/ont00001017> (Agent)
 
-AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.ontologyrepository.com/CommonCoreOntologies/Agent> "A Material Entity that is capable of performing Planned Acts"@en)
-AnnotationAssertion(<http://www.ontologyrepository.com/CommonCoreOntologies/is_curated_in_ontology> <http://www.ontologyrepository.com/CommonCoreOntologies/Agent> "http://www.ontologyrepository.com/CommonCoreOntologies/Mid/AgentOntology"^^xsd:anyURI)
-AnnotationAssertion(rdfs:label <http://www.ontologyrepository.com/CommonCoreOntologies/Agent> "Agent"@en)
-EquivalentClasses(<http://www.ontologyrepository.com/CommonCoreOntologies/Agent> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/BFO_0000040> ObjectSomeValuesFrom(<http://www.ontologyrepository.com/CommonCoreOntologies/agent_in> <http://purl.obolibrary.org/obo/BFO_0000015>)))
-SubClassOf(<http://www.ontologyrepository.com/CommonCoreOntologies/Agent> <http://purl.obolibrary.org/obo/BFO_0000040>)
+AnnotationAssertion(rdfs:label <https://www.commoncoreontologies.org/ont00001017> "Agent"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://www.commoncoreontologies.org/ont00001017> "A Material Entity that bears an Agent Capability."@en)
+AnnotationAssertion(<https://www.commoncoreontologies.org/ont00001754> <https://www.commoncoreontologies.org/ont00001017> "Schlosser, Markus, \"Agency\", The Stanford Encyclopedia of Philosophy (Winter 2019 Edition), Edward N. Zalta (ed.), available at: https://plato.stanford.edu/archives/win2019/entries/agency/"@en)
+AnnotationAssertion(<https://www.commoncoreontologies.org/ont00001760> <https://www.commoncoreontologies.org/ont00001017> <https://www.commoncoreontologies.org/AgentOntology>)
+EquivalentClasses(<https://www.commoncoreontologies.org/ont00001017> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/BFO_0000040> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000196> <https://www.commoncoreontologies.org/ont00001379>)))
+SubClassOf(<https://www.commoncoreontologies.org/ont00001017> <http://purl.obolibrary.org/obo/BFO_0000040>)
 
-# Class: <http://www.ontologyrepository.com/CommonCoreOntologies/AgentCapability> (Agent Capability)
+# Class: <https://www.commoncoreontologies.org/ont00001379> (Agent Capability)
 
-AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.ontologyrepository.com/CommonCoreOntologies/AgentCapability> "A Realizable Entity that inheres in an Agent to the extent of that Agent's capacity to realize it in Intentional Acts of a certain type."@en)
-AnnotationAssertion(<http://www.ontologyrepository.com/CommonCoreOntologies/is_curated_in_ontology> <http://www.ontologyrepository.com/CommonCoreOntologies/AgentCapability> "http://www.ontologyrepository.com/CommonCoreOntologies/Mid/AgentOntology"^^xsd:anyURI)
-AnnotationAssertion(rdfs:label <http://www.ontologyrepository.com/CommonCoreOntologies/AgentCapability> "Agent Capability"@en)
-SubClassOf(<http://www.ontologyrepository.com/CommonCoreOntologies/AgentCapability> <http://purl.obolibrary.org/obo/BFO_0000017>)
+AnnotationAssertion(rdfs:label <https://www.commoncoreontologies.org/ont00001379> "Agent Capability"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://www.commoncoreontologies.org/ont00001379> "A Realizable Entity that inheres in a Material Entity in virtue of that Material Entity's capacity to realize it in some Planned Act."@en)
+AnnotationAssertion(<https://www.commoncoreontologies.org/ont00001754> <https://www.commoncoreontologies.org/ont00001379> "Schlosser, Markus, \"Agency\", The Stanford Encyclopedia of Philosophy (Winter 2019 Edition), Edward N. Zalta (ed.), available at: https://plato.stanford.edu/archives/win2019/entries/agency/"@en)
+AnnotationAssertion(<https://www.commoncoreontologies.org/ont00001760> <https://www.commoncoreontologies.org/ont00001379> <https://www.commoncoreontologies.org/AgentOntology>)
+SubClassOf(<https://www.commoncoreontologies.org/ont00001379> <http://purl.obolibrary.org/obo/BFO_0000017>)
 
 
 )

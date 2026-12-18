@@ -1,5 +1,5 @@
 
-![Build Status](https://github.com/OpenLHS/OpenLHS-Imports/workflows/CI/badge.svg)
+![Build Status](https://github.com/OpenLHS/OpenLHS-Imports/actions/workflows/qc.yml/badge.svg)
 # External imports ontology
 
 Description: None

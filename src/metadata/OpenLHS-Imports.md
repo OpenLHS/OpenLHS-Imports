@@ -34,8 +34,10 @@ dependencies:
 - id: ro
 - id: obi
 - id: iao
+- id: sepio
+- id: ogms
 - id: omrse
-
+- id: cco
 tracker: https://github.com/OpenLHS/OpenLHS-Imports/issues
 license:
   url: http://creativecommons.org/licenses/by/3.0/

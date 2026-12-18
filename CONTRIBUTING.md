@@ -8,7 +8,6 @@ changes to this document in a pull request.
 
 ## Table Of Contents
 
-- [Code of Conduct](#code-of-conduct)
 - [Guidelines for Contributions and Requests](#contributions)
     * [Reporting problems with the ontology](#reporting-bugs)
     * [Requesting new terms](#requesting-terms)
@@ -16,14 +15,6 @@ changes to this document in a pull request.
 - [Best practices](#best-practices)
     * [How to write a great issue?](#great-issues)
     * [How to create a great pull/merge request?](#great-pulls)
-
-<a id="code-of-conduct"></a>
-
-## Code of Conduct
-
-The External imports ontology team strives to create a
-welcoming environment for editors, users and other contributors.
-Please carefully read our [Code of Conduct](CODE_OF_CONDUCT.md).
 
 <a id="contributions"></a>
 
@@ -86,7 +77,7 @@ If you have never editted this ontology before, first follow a [general tutorial
 
 ### How to write great issues?
 
-Please refer to the [OBO Academy best practices](https://oboacademy.github.io/obook/lesson/term-request/).
+Please refer to the [OBO Academy term request guide](https://oboacademy.github.io/obook/howto/term-request/).
 
 <a id="great-pulls"></a>
 
