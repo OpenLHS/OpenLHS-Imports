@@ -17,19 +17,18 @@ These are the current imports in OPENLHS-IMPORTS
 | Import | URL | Type |
 | ------ | --- | ---- |
 | bfo | http://purl.obolibrary.org/obo/bfo.owl | mirror |
+| cob | http://purl.obolibrary.org/obo/cob.owl | custom |
 | ro | http://purl.obolibrary.org/obo/ro.owl | custom |
 | obi | http://purl.obolibrary.org/obo/obi.owl | custom |
 | iao | http://purl.obolibrary.org/obo/iao.owl | custom |
 | sepio | https://raw.githubusercontent.com/monarch-initiative/SEPIO-ontology/master/sepio.owl | custom |
 | ogms | http://purl.obolibrary.org/obo/ogms.owl | custom |
 | omrse | http://purl.obolibrary.org/obo/omrse.owl | custom |
-| cco | https://raw.githubusercontent.com/CommonCoreOntology/CommonCoreOntologies/master/cco-merged/MergedAllCoreOntology-v1.4-2023-04-07.ttl | custom |
-
+| cco | https://github.com/CommonCoreOntology/CommonCoreOntologies/raw/refs/heads/develop/src/cco-merged/CommonCoreOntologiesMerged.ttl | custom |
 ## Components
 Components, in contrast to imports, are considered full members of the ontology. This means that any axiom in a component is also included in the ontology base - which means it is considered _native_ to the ontology. While this sounds complicated, consider this: conceptually, no component should be part of more than one ontology. If that seems to be the case, we are most likely talking about an import. Components are often not needed for ontologies, but there are some use cases:
 
 1. There is an automated process that generates and re-generates a part of the ontology
 2. A part of the ontology is managed in ROBOT templates
 3. The expressivity of the component is higher than the format of the edit file. For example, people still choose to manage their ontology in OBO format (they should not) missing out on a lot of owl features. They may choose to manage logic that is beyond OBO in a specific OWL component.
-
 

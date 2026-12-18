@@ -21,7 +21,20 @@ $(IMPORTDIR)/obi_import.owl: $(MIRRORDIR)/obi.owl
 $(IMPORTDIR)/iao_import.owl: $(MIRRORDIR)/iao.owl
 	if [ $(IMP) = true ]; then $(ROBOT) query -i $< --update ../sparql/preprocess-module.ru \
 		extract -T $(IMPORTDIR)/iao_terms.txt --force true --copy-ontology-annotations true --individuals exclude --method BOT --intermediates none \
+		remove -t COB:0000035 \
+		query --update ../sparql/iao_clean.ru \
 		filter -T $(IMPORTDIR)/iao_terms.txt --select "self annotations" --trim false \
+		query --update ../sparql/inject-subset-declaration.ru --update ../sparql/inject-synonymtype-declaration.ru --update ../sparql/postprocess-module.ru \
+		$(ANNOTATE_CONVERT_FILE); fi
+
+## Module for ontology: cob
+
+$(IMPORTDIR)/cob_import.owl: $(MIRRORDIR)/cob.owl
+	if [ $(IMP) = true ]; then $(ROBOT) query -i $< --update ../sparql/preprocess-module.ru \
+		extract -T $(IMPORTDIR)/cob_terms.txt --force true --copy-ontology-annotations true --individuals exclude --method BOT --intermediates none \
+		remove -t UBERON:0000465 \
+		filter -T $(IMPORTDIR)/cob_terms.txt --select "self annotations" --trim false \
+		query --update ../sparql/cob_clean.ru \
 		query --update ../sparql/inject-subset-declaration.ru --update ../sparql/inject-synonymtype-declaration.ru --update ../sparql/postprocess-module.ru \
 		$(ANNOTATE_CONVERT_FILE); fi
 
@@ -51,7 +64,6 @@ $(IMPORTDIR)/cco_import.owl: $(MIRRORDIR)/cco.owl
 	if [ $(IMP) = true ]; then $(ROBOT) query -i $< --update ../sparql/preprocess-module.ru \
 		extract -T $(IMPORTDIR)/cco_terms.txt --force true --copy-ontology-annotations true --individuals exclude --method BOT --intermediates none \
 		filter -T $(IMPORTDIR)/cco_terms.txt --select "self annotations" --trim false \
-		rename --add-prefix "cco: http://www.ontologyrepository.com/CommonCoreOntologies/" --mapping cco:definition obo:IAO_0000115 \
 		query --update ../sparql/cco_clean.ru \
 		query --update ../sparql/inject-subset-declaration.ru --update ../sparql/inject-synonymtype-declaration.ru --update ../sparql/postprocess-module.ru \
 		$(ANNOTATE_CONVERT_FILE); fi

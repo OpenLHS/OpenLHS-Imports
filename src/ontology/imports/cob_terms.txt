@@ -1,0 +1,2 @@
+COB:0000082	# Planned process
+COB:0000022	# Organism

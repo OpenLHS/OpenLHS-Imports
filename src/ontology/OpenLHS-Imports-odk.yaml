@@ -14,6 +14,8 @@ import_group:
   products:
     - id: bfo
       module_type: mirror
+    - id: cob
+      module_type: custom
     - id: ro
       module_type: custom
     - id: obi
@@ -28,7 +30,7 @@ import_group:
     - id: omrse
       module_type: custom
     - id: cco
-      mirror_from: "https://raw.githubusercontent.com/CommonCoreOntology/CommonCoreOntologies/master/cco-merged/MergedAllCoreOntology-v1.4-2023-04-07.ttl"
+      mirror_from: "https://github.com/CommonCoreOntology/CommonCoreOntologies/raw/refs/heads/develop/src/cco-merged/CommonCoreOntologiesMerged.ttl"
       module_type: custom
 robot_report:
   custom_sparql_exports:

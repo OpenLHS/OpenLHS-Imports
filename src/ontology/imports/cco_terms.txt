@@ -1,5 +1,5 @@
-http://www.ontologyrepository.com/CommonCoreOntologies/Agent
-http://www.ontologyrepository.com/CommonCoreOntologies/agent_in
-http://www.ontologyrepository.com/CommonCoreOntologies/AgentCapability
-http://www.ontologyrepository.com/CommonCoreOntologies/has_capability
-http://www.ontologyrepository.com/CommonCoreOntologies/has_agent
+https://www.commoncoreontologies.org/ont00001017 #Agent
+https://www.commoncoreontologies.org/ont00001787 #agent_in
+https://www.commoncoreontologies.org/ont00001379 #AgentCapability
+https://www.commoncoreontologies.org/ont00001954 #has_capability
+https://www.commoncoreontologies.org/ont00001833 #has_agent
