@@ -4,18 +4,6 @@
 
 Description: None
 
-More information can be found at http://obofoundry.org/ontology/OpenLHS-Imports
-
-## Versions
-
-### Stable release versions
-
-The latest version of the ontology can always be found at:
-
-http://purl.obolibrary.org/obo/OpenLHS-Imports.owl
-
-(note this will not show up until the request has been approved by obofoundry.org)
-
 ### Editors' version
 
 Editors of this ontology should use the edit version, [src/ontology/OpenLHS-Imports-edit.owl](src/ontology/OpenLHS-Imports-edit.owl)
