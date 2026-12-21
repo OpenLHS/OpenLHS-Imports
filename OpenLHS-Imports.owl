@@ -17,11 +17,11 @@
      xmlns:subsets="http://purl.obolibrary.org/obo/ro/subsets#"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/OpenLHS-Imports.owl">
-        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/OpenLHS-Imports/releases/2026-12-18/OpenLHS-Imports.owl"/>
+        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/OpenLHS-Imports/releases/2026-12-21/OpenLHS-Imports.owl"/>
         <dcterms:description>None</dcterms:description>
         <dcterms:license rdf:resource="https://creativecommons.org/licenses/unspecified"/>
         <dcterms:title>External imports ontology</dcterms:title>
-        <owl:versionInfo>2026-12-18</owl:versionInfo>
+        <owl:versionInfo>2026-12-21</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -491,18 +491,6 @@ A continuant cannot have an occurrent as part: use &apos;participates in&apos;. 
     
 
 
-    <!-- http://purl.obolibrary.org/obo/BFO_0000056 -->
-
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000056"/>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/BFO_0000057 -->
-
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000057"/>
-    
-
-
     <!-- http://purl.obolibrary.org/obo/BFO_0000062 -->
 
     <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000062">
@@ -597,12 +585,6 @@ A continuant cannot have an occurrent as part: use &apos;participates in&apos;. 
         <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/bfo.owl"/>
         <rdfs:label xml:lang="en">contains process</rdfs:label>
     </owl:ObjectProperty>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/BFO_0000196 -->
-
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000196"/>
     
 
 
@@ -1425,18 +1407,10 @@ every c that is a concretization of g specifically denotes r</obo:IAO_0000116>
     
 
 
-    <!-- http://www.ontologyrepository.com/CommonCoreOntologies/capability_of -->
-
-    <owl:ObjectProperty rdf:about="http://www.ontologyrepository.com/CommonCoreOntologies/capability_of">
-        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/RO_0000052"/>
-    </owl:ObjectProperty>
-    
-
-
     <!-- https://www.commoncoreontologies.org/ont00001787 -->
 
     <owl:ObjectProperty rdf:about="https://www.commoncoreontologies.org/ont00001787">
-        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000056"/>
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/RO_0000056"/>
         <owl:inverseOf rdf:resource="https://www.commoncoreontologies.org/ont00001833"/>
         <rdfs:domain rdf:resource="https://www.commoncoreontologies.org/ont00001017"/>
         <rdfs:label xml:lang="en">agent in</rdfs:label>
@@ -1449,7 +1423,7 @@ every c that is a concretization of g specifically denotes r</obo:IAO_0000116>
     <!-- https://www.commoncoreontologies.org/ont00001833 -->
 
     <owl:ObjectProperty rdf:about="https://www.commoncoreontologies.org/ont00001833">
-        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000057"/>
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/RO_0000057"/>
         <rdfs:range rdf:resource="https://www.commoncoreontologies.org/ont00001017"/>
         <rdfs:label xml:lang="en">has agent</rdfs:label>
         <skos:definition xml:lang="en">x has agent y =Def y agent in x.</skos:definition>
@@ -1461,9 +1435,13 @@ every c that is a concretization of g specifically denotes r</obo:IAO_0000116>
     <!-- https://www.commoncoreontologies.org/ont00001889 -->
 
     <owl:ObjectProperty rdf:about="https://www.commoncoreontologies.org/ont00001889">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/RO_0000052"/>
         <owl:inverseOf rdf:resource="https://www.commoncoreontologies.org/ont00001954"/>
         <rdfs:domain rdf:resource="https://www.commoncoreontologies.org/ont00001379"/>
         <rdfs:range rdf:resource="https://www.commoncoreontologies.org/ont00001017"/>
+        <rdfs:label xml:lang="en">capability of</rdfs:label>
+        <skos:definition xml:lang="en">x capability_of y iff y is an instance of Agent and x is an instance of Agent Capability, such that x inheres in y.</skos:definition>
+        <www:ont00001760 rdf:resource="https://www.commoncoreontologies.org/AgentOntology"/>
     </owl:ObjectProperty>
     
 
@@ -1471,7 +1449,7 @@ every c that is a concretization of g specifically denotes r</obo:IAO_0000116>
     <!-- https://www.commoncoreontologies.org/ont00001954 -->
 
     <owl:ObjectProperty rdf:about="https://www.commoncoreontologies.org/ont00001954">
-        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000196"/>
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/RO_0000053"/>
         <rdfs:domain rdf:resource="https://www.commoncoreontologies.org/ont00001017"/>
         <rdfs:range rdf:resource="https://www.commoncoreontologies.org/ont00001379"/>
         <rdfs:label xml:lang="en">has capability</rdfs:label>
@@ -3846,14 +3824,6 @@ edited date: 30 SEPT 2015</obo:IAO_0000232>
     
 
 
-    <!-- http://purl.obolibrary.org/obo/OPENLHS-IMPORTS_0000000 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/OPENLHS-IMPORTS_0000000">
-        <rdfs:label xml:lang="en">root node</rdfs:label>
-    </owl:Class>
-    
-
-
     <!-- http://purl.obolibrary.org/obo/SEPIO_0000174 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/SEPIO_0000174">
@@ -3908,17 +3878,6 @@ The phrase &quot;the pink elephant&quot; describes an entity, but is not a &apos
     <!-- https://www.commoncoreontologies.org/ont00001017 -->
 
     <owl:Class rdf:about="https://www.commoncoreontologies.org/ont00001017">
-        <owl:equivalentClass>
-            <owl:Class>
-                <owl:intersectionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/BFO_0000040"/>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000196"/>
-                        <owl:someValuesFrom rdf:resource="https://www.commoncoreontologies.org/ont00001379"/>
-                    </owl:Restriction>
-                </owl:intersectionOf>
-            </owl:Class>
-        </owl:equivalentClass>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000040"/>
         <rdfs:label xml:lang="en">Agent</rdfs:label>
         <skos:definition xml:lang="en">A Material Entity that bears an Agent Capability.</skos:definition>

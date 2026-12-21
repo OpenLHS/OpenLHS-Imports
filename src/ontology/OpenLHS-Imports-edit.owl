@@ -22,7 +22,6 @@ Annotation(dcterms:description "None")
 Annotation(dcterms:license <https://creativecommons.org/licenses/unspecified>)
 Annotation(dcterms:title "External imports ontology")
 
-Declaration(Class(<http://purl.obolibrary.org/obo/OPENLHS-IMPORTS_0000000>))
 Declaration(AnnotationProperty(dcterms:description))
 Declaration(AnnotationProperty(dcterms:license))
 Declaration(AnnotationProperty(dcterms:title))
@@ -42,15 +41,6 @@ AnnotationAssertion(rdfs:label dcterms:license "license")
 
 AnnotationAssertion(rdfs:label dcterms:title "title")
 
-
-
-############################
-#   Classes
-############################
-
-# Class: <http://purl.obolibrary.org/obo/OPENLHS-IMPORTS_0000000> (root node)
-
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OPENLHS-IMPORTS_0000000> "root node"@en)
 
 
 )

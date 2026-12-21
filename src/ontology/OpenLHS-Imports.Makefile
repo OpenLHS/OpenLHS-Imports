@@ -63,6 +63,7 @@ $(IMPORTDIR)/ogms_import.owl: $(MIRRORDIR)/ogms.owl
 $(IMPORTDIR)/cco_import.owl: $(MIRRORDIR)/cco.owl
 	if [ $(IMP) = true ]; then $(ROBOT) query -i $< --update ../sparql/preprocess-module.ru \
 		extract -T $(IMPORTDIR)/cco_terms.txt --force true --copy-ontology-annotations true --individuals exclude --method BOT --intermediates none \
+		remove -t BFO:0000057 -t BFO:0000056 -t BFO:0000197 -t BFO:0000196 -t BFO:0000194 -t BFO:0000195 \
 		filter -T $(IMPORTDIR)/cco_terms.txt --select "self annotations" --trim false \
 		query --update ../sparql/cco_clean.ru \
 		query --update ../sparql/inject-subset-declaration.ru --update ../sparql/inject-synonymtype-declaration.ru --update ../sparql/postprocess-module.ru \
