@@ -3,3 +3,4 @@ https://www.commoncoreontologies.org/ont00001787 #agent_in
 https://www.commoncoreontologies.org/ont00001379 #AgentCapability
 https://www.commoncoreontologies.org/ont00001954 #has_capability
 https://www.commoncoreontologies.org/ont00001833 #has_agent
+https://www.commoncoreontologies.org/ont00001889 #capability_of
